@@ -4,6 +4,9 @@
 
 **[LLM N8](https://llmn8.app)**
 
+<a href="https://apps.apple.com/us/app/llm-n8/id6835693153"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="48"></a>
+<a href="https://play.google.com/store/apps/details?id=com.ecodia.llmn8"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="48"></a>
+
 ## AI usage, spend and budgets — all on your device.
 
 LLM N8 is a local-first mobile app for the AI providers you already pay for. It
@@ -45,6 +48,9 @@ without an account, a server, or telemetry.
 
 ## Availability
 
-LLM N8 is coming soon to the App Store and Google Play.
+LLM N8 is available now on both stores — $0.99, version 0.1.0 (a beta):
+
+- **App Store (iPhone and iPad):** <https://apps.apple.com/us/app/llm-n8/id6835693153>
+- **Google Play (Android):** <https://play.google.com/store/apps/details?id=com.ecodia.llmn8>
 
 Copyright © Ecodia — https://ecodia.com
