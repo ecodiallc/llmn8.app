@@ -3,6 +3,6 @@ contact_links:
   - name: Questions and discussions
     url: https://github.com/ecodiallc/llmn8.app/discussions
     about: Ask a question or share a tip with other users
-  - name: LLM N8 help
-    url: https://llmn8.app
-    about: Guides and FAQs for LLM N8
+  - name: LLM N8 FAQ
+    url: https://llmn8.app/FAQ.html
+    about: Frequently asked questions about LLM N8
